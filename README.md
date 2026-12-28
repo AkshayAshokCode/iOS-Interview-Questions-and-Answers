@@ -1,6 +1,6 @@
 # iOS Interview Questions & Answers
 
-A revision guide for iOS developer interviews: **526 questions with fully explained answers**, split into 25 topics. It covers Swift, concurrency, UIKit and SwiftUI, architecture, system design and what's new in iOS 26 and Swift 6.
+A revision guide for iOS developer interviews: **602 questions with fully explained answers**, split into 29 topics. It covers Swift, concurrency, UIKit and SwiftUI, architecture, system design and what's new in iOS 26 and Swift 6.
 
 Every answer opens with a short **In short:** line you can say in the interview, then explains the concept in depth: how it works, code, comparison tables, diagrams, common pitfalls and likely follow-up questions. Answers are hidden in collapsible blocks, so you can **test yourself first** and then click to check.
 
@@ -82,6 +82,8 @@ The [study tracker](https://akshayashokcode.github.io/iOS-Interview-Questions-an
 | 13 | [Networking](topics/13-networking.md) | 20 | URLSession, network layer design, Codable, token refresh, caching, pinning |
 | 14 | [Data Persistence](topics/14-data-persistence.md) | 19 | UserDefaults, Keychain, Core Data stack & concurrency, SwiftData, CloudKit |
 | 15 | [Background Tasks & Notifications](topics/15-background-notifications.md) | 14 | BGTaskScheduler, APNs flow, silent push, notification extensions, Live Activities |
+| 27 | [Payments & Subscriptions (StoreKit)](topics/27-payments-storekit.md) | 19 | When IAP is required, StoreKit 2 purchase flow, JWS verification, Transaction.updates, entitlements, subscription groups & offers, App Store Server API & notifications, refunds, external purchase rules |
+| 29 | [Cross-Platform: KMP & Android vs iOS](topics/29-cross-platform-kmp.md) | 20 | What to share, source sets, Swift interop & Swift export, Compose Multiplatform, adopting KMP, Compose vs SwiftUI, coroutines vs Swift concurrency, keeping two apps aligned |
 
 ### 🔴 Quality, Security & Delivery
 
@@ -100,6 +102,8 @@ The [study tracker](https://akshayashokcode.github.io/iOS-Interview-Questions-an
 | 21 | [What's New & Trending](topics/21-whats-new-trending.md) | 20 | iOS 17/18/26, Liquid Glass, Foundation Models, App Intents, Swift 6.2, policies, iOS 27, Swift 6.4, Xcode 27 |
 | 22 | [Coding, Scenarios & Behavioral](topics/22-coding-scenarios.md) | 24 | LRU cache, debounce, parallel fetch, find-the-bug, STAR answers |
 | 25 | [Company-Wise Questions](topics/25-company-wise-questions.md) | 23 | What Apple, Google, Meta, Amazon, Uber, Netflix and Indian product companies ask; machine coding; UPI app, quick commerce, Live Activity tracking, super-app, Reels-style feed |
+| 26 | [Senior Behavioral & Leadership](topics/26-senior-behavioral-leadership.md) | 19 | Senior STAR, story bank, disagreement, influence, mentoring, cross-team projects, incidents, pushing back on scope, killing a project, tech debt |
+| 28 | [Product Sense & Metrics](topics/28-product-sense-metrics.md) | 18 | Success and guardrail metrics, funnels, retention, event schemas, mobile A/B tests, reading results, rollouts, hang rate, prioritisation |
 
 ---
 
@@ -125,6 +129,8 @@ The [study tracker](https://akshayashokcode.github.io/iOS-Interview-Questions-an
 | 14 | 21 What's New + 22 Coding & Behavioral + 25 Company-Wise (your target companies) + Last-Minute Revision |
 
 **2 days before:** Struct vs class, ARC (03), Swift Concurrency (05), SwiftUI (10), UIKit lifecycle (09), Architecture (11), System Design (20) and the list below.
+
+**Senior and product-company loops:** add 26 Senior Behavioral & Leadership and 28 Product Sense & Metrics, 27 Payments if the app sells anything, and 29 Cross-Platform if the team ships both iOS and Android.
 
 ---
 

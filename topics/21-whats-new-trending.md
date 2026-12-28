@@ -672,7 +672,7 @@ flowchart TD
     F --> I["iOS app (SwiftUI)"]
 ```
 
-Kotlin/Native compiles the shared module to native machine code and produces an Apple framework. Today it exposes an **Objective-C** header, so Swift sees the Kotlin classes through Objective-C bridging. **Swift Export** (in progress) aims to produce Swift APIs directly, giving better interop.
+Kotlin/Native compiles the shared module to native machine code and produces an Apple framework. Today it exposes an **Objective-C** header, so Swift sees the Kotlin classes through Objective-C bridging. **Swift export** (Beta since Kotlin 2.5.0, December 2026) produces Swift APIs directly, giving better interop: Kotlin enums become native Swift enums, `suspend` functions become `async`, and `Flow`s can be consumed as an `AsyncSequence`. It needs a recent deployment target (iOS 18 or later) and the generated API is callable from Swift only, so apps that support older iOS versions or rely on CocoaPods stay on the Objective-C header for now.
 
 ```swift
 import Shared   // the KMP framework
@@ -703,7 +703,7 @@ final class ProductsModel {
 | | Debugging Kotlin code from Xcode is harder |
 
 **Likely follow-ups:**
-- *How do you expose a Kotlin `Flow` to SwiftUI?* With a wrapper or a library (such as SKIE or KMP-NativeCoroutines) that turns it into an `AsyncSequence`.
+- *How do you expose a Kotlin `Flow` to SwiftUI?* With the Objective-C header, use a wrapper or a library (such as SKIE or KMP-NativeCoroutines) that turns it into an `AsyncSequence`. With Swift export, flows are exported as `AsyncSequence` out of the box, and you iterate them with `for try await`.
 - *KMP vs Flutter?* KMP shares logic and keeps native UI; Flutter shares UI and logic with its own renderer.
 
 </details>

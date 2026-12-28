@@ -1649,4 +1649,4 @@ Don't use Swift's `hashValue` for this: it is randomly seeded per process, so th
 
 ---
 
-[⬅ Previous: Accessibility & Localization](24-accessibility-localization.md) · [⬅ Back to index](../README.md)
+[⬅ Previous: Accessibility & Localization](24-accessibility-localization.md) · [⬅ Back to index](../README.md) · [Next: Senior Behavioral & Leadership ➡](26-senior-behavioral-leadership.md)
